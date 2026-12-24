@@ -1,0 +1,42 @@
+# UrbanEV Şarj Doluluğu Tahmini
+
+Shenzhen bölgeleri için sonraki saatin dolu şarj noktası sayısını tahmin eden
+zaman serisi çalışması. Modeller PyTorch ile kurulmuştur.
+
+## Modeller
+
+- CNN
+- LSTM
+- CNN-BiLSTM
+- CNN-BiLSTM-Attention
+
+CNN, LSTM ve Attention'lı hibrit model için Optuna ile hiperparametre araması
+yapılmıştır. Eğitim/doğrulama/test ayrımı kronolojiktir; test verisi Optuna
+seçiminde kullanılmamıştır.
+
+## Veri
+
+UrbanEV veri seti Dryad'da yayımlanmıştır:
+https://doi.org/10.5061/dryad.np5hqc04z
+
+Ham veri dosyaları depoya eklenmemiştir. Çalıştırmak için `data/` klasörüne
+UrbanEV dosyalarını koyun: `occupancy.csv`, `e_price.csv`, `s_price.csv`,
+`weather_central.csv` ve `zone-information.csv`.
+
+## Çalıştırma
+
+1. `notebooks/urbanev_project.ipynb` dosyasını Colab'da açın.
+2. Veri dosyalarını beklenen Drive klasörüne koyun.
+3. Notebook hücrelerini sırayla çalıştırın.
+
+## Klasörler
+
+- `models/`: dört PyTorch model mimarisi
+- `notebooks/`: Colab çalışma defteri
+- `results/`: metrik tabloları ve grafikler
+
+## Metrik notu
+
+Hedefte sıfıra çok yakın pozitif değerler olduğu için ham MAPE yanıltıcı
+olabilir. Sonuçlarda hedefi en az 1 olan kayıtlar için MAPE ve ayrıca WAPE
+raporlanmıştır.
