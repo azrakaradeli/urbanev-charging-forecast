@@ -40,3 +40,12 @@ UrbanEV dosyalarını koyun: `occupancy.csv`, `e_price.csv`, `s_price.csv`,
 Hedefte sıfıra çok yakın pozitif değerler olduğu için ham MAPE yanıltıcı
 olabilir. Sonuçlarda hedefi en az 1 olan kayıtlar için MAPE ve ayrıca WAPE
 raporlanmıştır.
+
+## Ek görseller
+
+`results/` klasöründe veri kümesine giriş, kalite kontrolü (sıfır doluluk günleri)
+ve dört temel modelin karşılaştırması için ek grafikler bulunur. Bu görsellerin
+üretim betiği `scripts/create_urbanev_visuals.py` dosyasındadır. Ham veri depoya
+eklenmemiştir. Betiği çalıştırmak için gerekli CSV dosyalarını `data/` içine
+koyup `python scripts/create_urbanev_visuals.py` komutunu çalıştırın; başka bir
+konum kullanıyorsanız `--data-dir /dosya/yolu` seçeneğini verin.
