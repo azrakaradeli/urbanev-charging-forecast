@@ -1,0 +1,5 @@
+Koşul,MAE_değişim_%,RMSE_değişim_%,WAPE_değişim_%
+Tüm özellikler,0.0,0.0,0.0
+Hava çıkarıldı,7.1,4.86,7.1
+Fiyatlar çıkarıldı,-3.59,-4.29,-3.59
+Hava ve fiyatlar çıkarıldı,-7.07,-6.12,-7.07
