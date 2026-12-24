@@ -35,6 +35,10 @@ UrbanEV dosyalarını koyun: `occupancy.csv`, `e_price.csv`, `s_price.csv`,
 - `notebooks/`: Colab çalışma defteri
 - `results/`: metrik tabloları ve grafikler
 
+## Ek kıyaslar ve tekrarlı eğitim
+
+Notebook içinde basit kalıcılık referansı (sonraki saat = mevcut saat), isteğe bağlı LightGBM kıyası ve Optuna ile bulunan ayarları üç seed ile yeniden eğitip ortalama/standart sapma hesaplayan hücreler bulunur. Seed tekrarları ve LightGBM hücresi çalıştırılmadan bu sonuçlar raporlanmamalıdır.
+
 ## Metrik notu
 
 Hedefte sıfıra çok yakın pozitif değerler olduğu için ham MAPE yanıltıcı
