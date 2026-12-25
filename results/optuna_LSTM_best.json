@@ -1,0 +1,12 @@
+{
+  "model": "LSTM",
+  "best_value_scaled_mse": 0.016615690320638792,
+  "best_params": {
+    "dropout": 0.13976012940795446,
+    "hidden_size": 64,
+    "num_layers": 1,
+    "lr": 0.002659610303847699,
+    "weight_decay": 2.3761467834970834e-06
+  },
+  "trials_total": 20
+}

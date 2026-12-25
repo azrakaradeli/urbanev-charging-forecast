@@ -1,0 +1,12 @@
+{
+  "model": "CNN",
+  "best_value_scaled_mse": 0.023138585174741922,
+  "best_params": {
+    "dropout": 0.10241873218608225,
+    "hidden_channels": 32,
+    "kernel_size": 5,
+    "lr": 0.0013029176893862994,
+    "weight_decay": 0.00010639892140284232
+  },
+  "trials_total": 20
+}

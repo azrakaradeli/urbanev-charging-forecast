@@ -35,9 +35,9 @@ UrbanEV dosyalarını koyun: `occupancy.csv`, `e_price.csv`, `s_price.csv`,
 - `notebooks/`: Colab çalışma defteri
 - `results/`: metrik tabloları ve grafikler
 
-## Ek kıyaslar ve tekrarlı eğitim
+## Baseline ve Optuna
 
-Notebook içinde basit kalıcılık referansı (sonraki saat = mevcut saat), isteğe bağlı LightGBM kıyası ve Optuna ile bulunan ayarları üç seed ile yeniden eğitip ortalama/standart sapma hesaplayan hücreler bulunur. Seed tekrarları ve LightGBM hücresi çalıştırılmadan bu sonuçlar raporlanmamalıdır.
+Notebook içinde hesaplanan kalıcılık referansı (`sonraki saat = mevcut saat`) ve Optuna aramasından kaydedilen en iyi ayar JSON dosyaları `results/` klasöründedir. Deneme başına Optuna CSV geçmişi bu çalışma kopyasında mevcut değildir.
 
 ## Metrik notu
 

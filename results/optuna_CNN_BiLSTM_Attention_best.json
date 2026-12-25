@@ -1,0 +1,14 @@
+{
+  "model": "CNN_BiLSTM_Attention",
+  "best_value_scaled_mse": 0.016589430200815932,
+  "best_params": {
+    "dropout": 0.12506102575885675,
+    "cnn_channels": 32,
+    "hidden_size": 96,
+    "kernel_size": 3,
+    "num_layers": 1,
+    "lr": 0.0020876552397739523,
+    "weight_decay": 0.00063712163872741
+  },
+  "trials_total": 20
+}
