@@ -37,7 +37,7 @@ UrbanEV dosyalarını koyun: `occupancy.csv`, `e_price.csv`, `s_price.csv`,
 
 ## Baseline ve Optuna
 
-Notebook içinde hesaplanan kalıcılık referansı (`sonraki saat = mevcut saat`) ve Optuna aramasından kaydedilen en iyi ayar JSON dosyaları `results/` klasöründedir. Deneme başına Optuna CSV geçmişi bu çalışma kopyasında mevcut değildir.
+Notebook içinde hesaplanan kalıcılık referansı (`sonraki saat = mevcut saat`) ve Optuna aramasından kaydedilen en iyi ayar JSON dosyaları `results/` klasöründedir.
 
 ## Metrik notu
 
